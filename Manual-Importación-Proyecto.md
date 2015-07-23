@@ -29,6 +29,7 @@ Para que vuestra rama aparezca en el remoto:
 * En la ventana que aparece marcad la opcion de _Push current branch to alternative branch_ 
 ![](http://i.gyazo.com/3fb7081fcc65d4b305a4ff49de494c67.png)
 * Pulsad _Push_
+
 Ahora ya tendréis vuestra rama creada y podréis programar ahí y subir vuestros cambios en ella.
 
 
