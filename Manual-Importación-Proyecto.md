@@ -7,6 +7,7 @@
 * Abrid Android Studio
 * Seleccionad _Check out project from Version Control_
 ![](http://i.gyazo.com/e246562a2130d3e849c6350d43ae1068.png)
+* Poned https://github.com/jorcox/DIIScover.git
 * Seleccionad GitHub
 * Introducid contraseña (jamarro por ejemplo)
 * Rellenad el formulario que aparece de la siguiente manera:
